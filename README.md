@@ -1,5 +1,7 @@
 # tuwezip-mcp
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/lifeme2027-tuwezip-mcp-e8nr9i?v=b32eafcaafcdf37ad08798c38d06c375)](https://m8ven.ai/mcp/lifeme2027-tuwezip-mcp-e8nr9i?s=readme)
+
 Windows x64 MCP server for [TuweZip](https://zip.tuwe.com) 0.3.8. An AI client starts `tuwezip-mcp.exe` on this computer and talks to it over stdio. The server packs ZIP, 7z, and tar.gz, and it seals or opens `.kas` / `.tuwe` payment archives.
 
 This repository holds the client examples and the rights notice. The program is the Release asset `tuwezip-mcp-0.3.8-win-x64.zip`. Its SHA-256 is in [checksums.txt](checksums.txt). The desktop installer is a separate download and is not this file.
